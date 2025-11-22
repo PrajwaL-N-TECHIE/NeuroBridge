@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroBridge | Eye-Tracking Communication</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="logo">NeuroBridge 🧠</div>
+        <div id="status">Initialize Camera...</div>
+        
+        <div class="cam-wrapper">
+            <video id="input_video" playsinline></video>
+            <canvas id="output_canvas"></canvas>
+        </div>
+    </div>
+
+    <div class="output-container">
+        <div id="text-bar" placeholder="Message will appear here..."></div>
+    </div>
+
+    <div class="keyboard-grid" id="keyboard">
+        <div class="key">A</div><div class="key">B</div><div class="key">C</div><div class="key">D</div><div class="key">E</div><div class="key">F</div>
+        <div class="key">G</div><div class="key">H</div><div class="key">I</div><div class="key">J</div><div class="key">K</div><div class="key">L</div>
+        <div class="key">M</div><div class="key">N</div><div class="key">O</div><div class="key">P</div><div class="key">Q</div><div class="key">R</div>
+        <div class="key">S</div><div class="key">T</div><div class="key">U</div><div class="key">V</div><div class="key">W</div><div class="key">X</div>
+        <div class="key">Y</div><div class="key">Z</div><div class="key">.</div><div class="key">?</div><div class="key action delete">⌫ DEL</div><div class="key action space">_ SPACE</div>
+        <div class="key action speak-btn">🔊 SPEAK</div>
+        <div class="key action clear-btn">❌ CLEAR</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
